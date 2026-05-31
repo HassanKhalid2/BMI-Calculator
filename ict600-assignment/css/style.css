@@ -1,0 +1,265 @@
+/* Reset & Global */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+
+html,
+body {
+    height: 100%;
+}
+
+main {
+    flex: 1;
+}
+
+/* Body */
+body {
+    display: flex;
+    flex-direction: column;
+    font-family: 'Segoe UI';
+    background: linear-gradient(to bottom, #ffffff,  #2f477c);
+    color: #333;
+    line-height: 1.6;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Navigation Container*/
+nav {
+    background: #1a1a2e;
+    padding: 15px 0;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+}
+
+/* Navigation Container */
+nav {
+    background: #1a1a2e;
+    padding: 15px 0;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+}
+
+/* Title (Hassan BMI Calculator) */
+.nav-title {
+    font-size: 24px;
+    font-weight: bold;
+    color: #ffdd59;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* Navigation Menu */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav ul li {
+    margin: 0;
+}
+
+/* Links inside menu only */
+nav a.nav-link {
+    text-decoration: none;
+    color: #f4f4f4;
+    font-size: 18px;
+    padding: 10px 20px;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+}
+
+nav a.nav-link:hover,
+nav a.nav-link.active {
+    background: #ffdd59;
+    color: #1a1a2e;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+
+/* Profile Container */
+.profile-container {
+    max-width: 650px;
+    background: linear-gradient(to bottom right, #ffffff, #e0f7fa);
+    margin: 50px auto;
+    padding: 40px 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.profile-container:hover {
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Profile Photo */
+.profile-photo {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+    border: 4px solid #ffdd59;
+}
+
+.profile-photo:hover {
+    transform: scale(1.05);
+}
+
+/* Headings */
+h1 {
+    color: #1a1a2e;
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+/* Paragraphs */
+p {
+    font-size: 17px;
+    margin: 5px 0;
+    color: #555;
+}
+
+.pfooter {
+    font-size: 17px;
+    margin: 5px 0;
+    color: #ffffff;
+}
+
+/* Form */
+form {
+    text-align: left;
+}
+
+form label {
+    display: block;
+    text-align: left;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #aaa;
+    border-radius: 25px;
+    margin-bottom: 15px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #00c6ff;
+    box-shadow: 0 0 8px rgba(0, 198, 255, 0.4);
+}
+
+.text-danger {
+    color: red;
+}
+
+/* Buttons */
+button {
+    width: 100%;
+    padding: 14px 0;
+    font-size: 18px;
+    background: #234755;
+    color: rgb(255, 246, 246);
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #eecb40;
+    color: #162644;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Inline Button */
+.button-inline {
+    width: auto;
+    display: inline-block;
+    padding: 15px 35px;
+    font-size: 20px;
+    border-radius: 50px;
+    background: #eecb40;
+    color: rgb(22, 38, 68);
+    border: none;
+    cursor: pointer;
+    transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.button-inline:hover {
+    transform: scale(1.15);
+    box-shadow: 0 8px 20px #eecb40;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 50px;
+    background: linear-gradient(to right, #1a1a2e, #162447);
+    color: #ffffff;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+}
+
+/*moving animation bar*/
+.announcement-bar {
+    position: relative;     
+    width: 100%;
+    height: 52px;           
+    min-height: 52px;       
+    overflow: hidden;
+    background: #ffdd59;
+    border-bottom: 3px solid #1a1a2e;
+}
+
+.marquee {
+    position: absolute;       
+    top: 50%;
+    transform: translateY(-50%);  
+    white-space: nowrap;
+}
+
+.marquee span {
+    display: inline-block;
+    font-size: 18px;
+    font-weight: bold;
+    color: #1a1a2e;
+    animation: slideText 15s linear infinite;
+}
+
+@keyframes slideText {
+    0% { transform: translateX(100vw); }
+    100% { transform: translateX(-100%); }
+}
